@@ -1,0 +1,30 @@
+# Archivos de Gradle
+.gradle/
+build/
+app/build/
+*.iml
+*.iws
+*.ipr
+.idea/
+local.properties
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Android Studio
+*.iml
+.idea/
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+*.cxx
+
+# Archivos de caché
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Archivos de usuario
+*.hprof
+*.log
